@@ -1,0 +1,22 @@
+<%- include('partials/header', { title }) %>
+<section class="page-hero container">
+  <p class="eyebrow">Selected work</p>
+  <h1>Ideas made <span class="highlight">tangible.</span></h1>
+  <p class="page-lead">A selection of projects from my studies and the ideas I’m exploring.</p>
+</section>
+<section class="container section projects-list">
+  <% projects.forEach((project, index) => { %>
+    <a class="project-card" href="/projects/<%= project.slug %>">
+      <div class="project-art <%= project.color %>">
+        <% if (project.slug === 'smart-eco') { %>
+          <div class="mock-window report-window"><div class="mock-top"><i></i><i></i><i></i><span>Smart Eco</span></div><div class="report-copy"><small>WASTE REPORT</small><strong>Waste category</strong><p>Location reported</p><div class="report-status"><span>Report received</span><b>Cleaner notified</b></div></div></div>
+        <% } else { %>
+          <div class="project-placeholder"><strong><%= project.title %></strong><span>Details coming soon</span></div>
+        <% } %>
+        <span class="project-number">0<%= index + 1 %></span>
+      </div>
+      <div class="project-card-info"><div><p class="card-type"><%= project.type %></p><h2><%= project.title %></h2><p class="project-summary"><%= project.description %></p></div><span class="circle-arrow" aria-hidden="true">↗</span></div>
+    </a>
+  <% }) %>
+</section>
+<%- include('partials/footer') %>

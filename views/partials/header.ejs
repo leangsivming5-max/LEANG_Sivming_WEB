@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The portfolio of LEANG Sivming, a Computer Science student specializing in Data Science.">
+  <title><%= title %> — <%= siteName %></title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <script src="/js/animations.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="/" aria-label="<%= siteName %>, home">LSM<span>.</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <% navItems.forEach((item) => { %>
+          <a class="<%= currentPath === item.href || (item.href === '/projects' && currentPath.startsWith('/projects/')) ? 'active' : '' %>" href="<%= item.href %>"><%= item.label %></a>
+        <% }) %>
+      </nav>
+      <a class="header-cta" href="/contact">Let’s talk <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">

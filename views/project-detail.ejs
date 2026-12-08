@@ -1,0 +1,26 @@
+<%- include('partials/header', { title }) %>
+<section class="project-detail-hero <%= project.color %>">
+  <div class="container detail-hero-inner">
+    <a class="back-link" href="/projects">← All projects</a>
+    <p class="eyebrow"><%= project.type %></p>
+    <h1><%= project.title %><span class="highlight">.</span></h1>
+    <p class="detail-lead"><%= project.description %></p>
+    <div class="detail-art">
+      <% if (project.slug === 'smart-eco') { %>
+        <div class="mock-window report-window"><div class="mock-top"><i></i><i></i><i></i><span>Smart Eco</span></div><div class="report-copy"><small>WASTE REPORT</small><strong>Waste category</strong><p>Location reported</p><div class="report-status"><span>Report received</span><b>Cleaner notified</b></div></div></div>
+      <% } else { %>
+        <div class="project-placeholder"><strong><%= project.title %></strong><span>Details coming soon</span></div>
+      <% } %>
+    </div>
+  </div>
+</section>
+<section class="container detail-content">
+  <aside class="detail-meta"><span>PROJECT</span><strong><%= project.title %></strong><% if (project.tags.length) { %><span>FOCUS</span><div class="tag-list"><% project.tags.forEach((tag) => { %><span><%= tag %></span><% }) %></div><% } %></aside>
+  <% if (project.detailsAvailable !== false) { %>
+    <div class="detail-story"><div><p class="eyebrow">The challenge</p><h2>Start with the <span class="highlight">why.</span></h2><p><%= project.challenge %></p></div><div><p class="eyebrow">The approach</p><h2>Make it work for <span class="highlight">people.</span></h2><p><%= project.approach %></p></div><div><p class="eyebrow">The outcome</p><h2>Small steps, real <span class="highlight">progress.</span></h2><p><%= project.outcome %></p></div></div>
+  <% } else { %>
+    <div class="detail-story"><p class="eyebrow">Project details coming soon</p></div>
+  <% } %>
+</section>
+<section class="detail-next"><div class="container"><p class="eyebrow">Have a good one in mind?</p><h2>Let’s make something <span class="highlight">useful.</span></h2><a class="button button-dark" href="/contact">Get in touch <span aria-hidden="true">↗</span></a></div></section>
+<%- include('partials/footer') %>

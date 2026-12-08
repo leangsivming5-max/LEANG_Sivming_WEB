@@ -1,0 +1,13 @@
+<%- include('partials/header', { title }) %>
+<section class="page-hero container">
+  <p class="eyebrow">An open notebook</p>
+  <h1>Notes from the <span class="highlight">process.</span></h1>
+  <p class="page-lead">Things I’m learning about design, technology, and the work of making useful things.</p>
+</section>
+<section class="container section blog-list">
+  <% posts.forEach((post, index) => { %>
+    <article class="blog-row"><span class="blog-index">0<%= index + 1 %></span><div class="blog-main"><div class="blog-meta"><span><%= post.category %></span><span><%= post.date %></span></div><h2><%= post.title %></h2><p><%= post.excerpt %></p></div><span class="circle-arrow blog-arrow" aria-hidden="true">↗</span></article>
+  <% }) %>
+  <p class="blog-note">More notes are on the way. Thanks for reading along.</p>
+</section>
+<%- include('partials/footer') %>

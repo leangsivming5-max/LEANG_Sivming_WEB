@@ -1,0 +1,40 @@
+[
+  {
+    "slug": "smartcash",
+    "title": "SmartCash",
+    "type": "Student project",
+    "description": "Project details coming soon.",
+    "challenge": "",
+    "approach": "",
+    "outcome": "",
+    "tags": [],
+    "detailsAvailable": false,
+    "color": "peach",
+    "featured": true
+  },
+  {
+    "slug": "smart-eco",
+    "title": "Smart Eco",
+    "type": "Waste reporting",
+    "description": "A waste-reporting solution that lets users classify litter by type and location, then alerts cleaning teams for targeted collection.",
+    "challenge": "Help cleaning staff find and collect reported trash by its category and location.",
+    "approach": "Users identify the trash category and where it is found, then send a report to the cleaning team.",
+    "outcome": "A reporting flow that connects trash reports with the cleaners responsible for collection.",
+    "tags": ["Waste reporting", "Data categorization"],
+    "color": "mint",
+    "featured": true
+  },
+  {
+    "slug": "khmer-annotation",
+    "title": "Khmer Annotation",
+    "type": "Student project",
+    "description": "Project details coming soon.",
+    "challenge": "",
+    "approach": "",
+    "outcome": "",
+    "tags": [],
+    "detailsAvailable": false,
+    "color": "lavender",
+    "featured": true
+  }
+]
